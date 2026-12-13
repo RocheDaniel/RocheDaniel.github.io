@@ -67,9 +67,9 @@
           <span>01 / FEATURED PROJECT</span>
           <span class="outlined-accent">SIEMENS-SPONSORED SENIOR DESIGN</span>
         </div>
-        <button class="image-button poster-frame" type="button" data-lightbox="assets/gos-poster.webp" data-caption="Gimballed Optical Sensor — senior design project poster" aria-label="Enlarge the Gimballed Optical Sensor project poster">
-          <img src="assets/gos-poster.webp" alt="Technical poster for the Gimballed Optical Sensor, showing design, analysis, and field testing" />
-          <span class="image-zoom">VIEW POSTER ↗</span>
+        <button class="image-button poster-frame" type="button" data-lightbox="assets/gos-cad-prototype.webp" data-caption="GOS CAD assembly alongside the fabricated prototype" aria-label="Enlarge the Gimballed Optical Sensor CAD and prototype image">
+          <img src="assets/gos-cad-prototype.webp" alt="GOS CAD model shown next to the finished fabricated prototype" />
+          <span class="image-zoom">VIEW IMAGE ↗</span>
         </button>
         <div class="featured-content">
           <div class="featured-topline">
@@ -87,7 +87,7 @@
             <li>Field-tested the system across the Hudson River, successfully tracking a <strong>10-inch target</strong> moving over an approximately <strong>80-foot path</strong> at a distance of about <strong>one mile</strong>.</li>
           </ul>
           <div class="media-grid media-grid-four">
-            <figure class="media-tile"><button class="image-button" type="button" data-lightbox="assets/gos-cad-prototype.webp" data-caption="GOS CAD assembly and finished prototype"><img loading="lazy" src="assets/gos-cad-prototype.webp" alt="GOS CAD model next to the fabricated and assembled prototype" /></button><figcaption>CAD MODEL & FINISHED HARDWARE</figcaption></figure>
+            <figure class="media-tile"><button class="image-button" type="button" data-lightbox="assets/gos-poster.webp" data-caption="Gimballed Optical Sensor — senior design project poster"><img loading="lazy" src="assets/gos-poster.webp" alt="Technical poster for the Gimballed Optical Sensor project showing system overview, design, and validation" /></button><figcaption>PROJECT POSTER OVERVIEW</figcaption></figure>
             <figure class="media-tile"><button class="image-button" type="button" data-lightbox="assets/gos-team.webp" data-caption="GOS team field testing the assembled prototype"><img loading="lazy" src="assets/gos-team.webp" alt="Project team with the GOS prototype during an outdoor field test" /></button><figcaption>FIELD TEST WITH THE PROJECT TEAM</figcaption></figure>
             <figure class="media-tile"><video controls preload="metadata" playsinline poster="assets/gos-video-poster.webp" aria-label="GOS live target-tracking field test video"><source src="assets/gos-tracking-demo.mp4" type="video/mp4" />Your browser does not support video playback.</video><figcaption>LIVE TRACKING TEST <span class="caption-note">(VIDEO)</span></figcaption></figure>
             <figure class="media-tile"><button class="image-button" type="button" data-lightbox="assets/gos-uav.webp" data-caption="Concept illustration of the future UAV application"><img loading="lazy" src="assets/gos-uav.webp" alt="Concept rendering of the unmanned aircraft that could carry the optical payload" /></button><figcaption>FUTURE UAV APPLICATION CONCEPT</figcaption></figure>
@@ -104,25 +104,28 @@
       </article>
 
       <div class="projects-grid" aria-label="Additional engineering projects">
-        <!-- MANUFACTURING -->
-        <article class="project-card" aria-labelledby="manufacturing-title">
-          <div class="card-head"><span>02 / MANUFACTURING SYSTEMS</span><span>ME 644</span></div>
-          <h3 id="manufacturing-title">Manufacturing Systems & Production Planning</h3>
-          <p class="project-subtitle">REVERSE ENGINEERING / PROCESS DESIGN / COST ANALYSIS</p>
-          <button class="image-button primary-card-image" type="button" data-lightbox="assets/mfg-assembly-tree.webp" data-caption="Assembly tree developed for the manufacturing plan"><img loading="lazy" src="assets/mfg-assembly-tree.webp" alt="JBL Flip 6 production and component assembly tree from the project presentation" /></button>
-          <p>Reverse-engineered the JBL Flip 6 portable speaker and developed an end-to-end manufacturing plan, covering component production, assembly operations, material requirements, workforce needs, machine capacity, and product cost.</p>
+        <!-- RFAL -->
+        <article class="project-card" aria-labelledby="rfal-title">
+          <div class="card-head"><span>02 / UNDERWATER ROBOTICS</span><span>2023 & 2024</span></div>
+          <h3 id="rfal-title">Robust Field Autonomy Lab</h3>
+          <p class="project-subtitle">RESEARCH ENGINEERING / MECHANICAL & ELECTRICAL INTEGRATION</p>
+          <button class="image-button primary-card-image rfal-cover" type="button" data-lightbox="assets/rfal-bluerov.webp" data-caption="BlueROV underwater robotic platform"><img loading="lazy" src="assets/rfal-bluerov.webp" alt="BlueROV underwater vehicle with thrusters, flotation and integrated enclosures" /></button>
+          <p>Contributed to underwater robotics research at Stevens Institute of Technology by developing hardware for a BlueROV submersible and building a custom launch-and-recovery system.</p>
+          <p class="subproject-name">BLUE ROV ELECTRONICS INTEGRATION</p>
           <ul class="compact-bullets">
-            <li>Defined manufacturing processes and operation sequences for six major manufactured components.</li>
-            <li>Compared level and hybrid production using MPS, MRP, EOQ, batch sizing, and resource planning.</li>
-            <li>Recommended a hybrid schedule to better match estimated demand and reduce excess inventory.</li>
+            <li>Designed an internal electronics mounting system and assembled two watertight cylindrical enclosures for battery power, sensors, and communications.</li>
+            <li>Completed wiring and inter-enclosure connections, supporting reliable communication with surface computers.</li>
           </ul>
-          <div class="stats-pair"><div><strong>$75.77</strong><span>MODELED DIRECT COST / UNIT</span></div><div><strong>~$130</strong><span>RETAIL REFERENCE IN STUDY</span></div></div>
+          <p class="subproject-name">LAUNCH & RECOVERY SYSTEM</p>
+          <ul class="compact-bullets">
+            <li>Designed a mechanical recovery fixture in SolidWorks using static equilibrium calculations, then prepared and assembled the aluminum extrusion structure for testing.</li>
+          </ul>
           <div class="mini-gallery">
-            <figure><button class="image-button" type="button" data-lightbox="assets/mfg-bom.webp" data-caption="Manufacturing bill of materials and processes"><img loading="lazy" src="assets/mfg-bom.webp" alt="Manufacturing bill of materials and process selection table" /></button><figcaption>BILL OF MATERIALS</figcaption></figure>
-            <figure><button class="image-button" type="button" data-lightbox="assets/mfg-schedule.webp" data-caption="Level versus hybrid master production schedules"><img loading="lazy" src="assets/mfg-schedule.webp" alt="Master production schedule comparison of level and hybrid plans" /></button><figcaption>PRODUCTION SCHEDULING</figcaption></figure>
-            <figure><button class="image-button" type="button" data-lightbox="assets/mfg-cost.webp" data-caption="Final product cost analysis"><img loading="lazy" src="assets/mfg-cost.webp" alt="Manufacturing cost analysis including a modeled direct unit cost of 75.77 dollars" /></button><figcaption>COST ANALYSIS</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/rfal-electronics-user.webp" data-caption="BlueROV electronics enclosure and internal integration"><img loading="lazy" src="assets/rfal-electronics-user.webp" alt="BlueROV cylindrical electronics enclosure with internal wiring, control hardware, and integrated components" /></button><figcaption>ELECTRONICS ENCLOSURE</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/rfal-launch-cad.webp" data-caption="SolidWorks design of the launch and recovery structure"><img loading="lazy" src="assets/rfal-launch-cad.webp" alt="SolidWorks CAD model of the launch and recovery frame" /></button><figcaption>RECOVERY SYSTEM CAD</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/rfal-launch-finished.webp" data-caption="Constructed launch and recovery assembly"><img loading="lazy" src="assets/rfal-launch-finished.webp" alt="Completed aluminum extrusion launch and recovery apparatus" /></button><figcaption>FABRICATED STRUCTURE</figcaption></figure>
           </div>
-          <div class="tag-list"><span>Process Planning</span><span>MPS / MRP</span><span>Capacity Analysis</span><span>Cost Modeling</span></div>
+          <div class="tag-list"><span>SolidWorks</span><span>CAD-to-Fabrication</span><span>Electrical Integration</span><span>Robotics</span></div>
         </article>
 
         <!-- COLD PLATE -->
@@ -130,7 +133,7 @@
           <div class="card-head"><span>03 / THERMAL ENGINEERING</span><span>ME 354</span></div>
           <h3 id="cold-title">Cold Plate Thermal Design & Optimization</h3>
           <p class="project-subtitle">HEAT TRANSFER / CFD / PARAMETRIC SIMULATION</p>
-          <button class="image-button primary-card-image" type="button" data-lightbox="assets/cold-thermal.webp" data-caption="SolidWorks Flow Simulation temperature distribution"><img loading="lazy" src="assets/cold-thermal.webp" alt="SolidWorks simulation showing a colored temperature contour across the cold plate" /></button>
+          <button class="image-button primary-card-image" type="button" data-lightbox="assets/cold-cad.webp" data-caption="Initial SolidWorks cold plate geometry"><img loading="lazy" src="assets/cold-cad.webp" alt="Initial SolidWorks CAD model of the aluminum cold plate channel geometry" /></button>
           <p>Designed and analyzed an aluminum liquid-cooled cold plate for thermal management of a multi-chip module. Combined analytical heat-transfer calculations with SolidWorks Flow Simulation to evaluate channel geometry and coolant flow conditions.</p>
           <ul class="compact-bullets">
             <li>Calculated hydraulic diameter, flow characteristics, Reynolds number, Nusselt number, and convective heat-transfer coefficients.</li>
@@ -146,28 +149,25 @@
           <div class="tag-list"><span>SolidWorks</span><span>Flow Simulation</span><span>Heat Transfer</span><span>Parametric Analysis</span></div>
         </article>
 
-        <!-- RFAL -->
-        <article class="project-card" aria-labelledby="rfal-title">
-          <div class="card-head"><span>04 / UNDERWATER ROBOTICS</span><span>2023 & 2024</span></div>
-          <h3 id="rfal-title">Robust Field Autonomy Lab</h3>
-          <p class="project-subtitle">RESEARCH ENGINEERING / MECHANICAL & ELECTRICAL INTEGRATION</p>
-          <button class="image-button primary-card-image rfal-cover" type="button" data-lightbox="assets/rfal-bluerov.webp" data-caption="BlueROV underwater robotic platform"><img loading="lazy" src="assets/rfal-bluerov.webp" alt="BlueROV underwater vehicle with thrusters, flotation and integrated enclosures" /></button>
-          <p>Contributed to underwater robotics research at Stevens Institute of Technology by developing hardware for a BlueROV submersible and building a custom launch-and-recovery system.</p>
-          <p class="subproject-name">BLUE ROV ELECTRONICS INTEGRATION</p>
+        <!-- MANUFACTURING -->
+        <article class="project-card" aria-labelledby="manufacturing-title">
+          <div class="card-head"><span>04 / MANUFACTURING SYSTEMS</span><span>ME 644</span></div>
+          <h3 id="manufacturing-title">Manufacturing Systems & Production Planning</h3>
+          <p class="project-subtitle">REVERSE ENGINEERING / PROCESS DESIGN / COST ANALYSIS</p>
+          <button class="image-button primary-card-image" type="button" data-lightbox="assets/mfg-speaker.webp" data-caption="Project background slide for the JBL Flip 6 manufacturing study"><img loading="lazy" src="assets/mfg-speaker.webp" alt="Background slide showing the JBL Flip 6 selected for the manufacturing systems study" /></button>
+          <p>Reverse-engineered the JBL Flip 6 portable speaker and developed an end-to-end manufacturing plan, covering component production, assembly operations, material requirements, workforce needs, machine capacity, and product cost.</p>
           <ul class="compact-bullets">
-            <li>Designed an internal electronics mounting system and assembled two watertight cylindrical enclosures for battery power, sensors, and communications.</li>
-            <li>Completed wiring and inter-enclosure connections, supporting reliable communication with surface computers.</li>
+            <li>Defined manufacturing processes and operation sequences for six major manufactured components.</li>
+            <li>Compared level and hybrid production using MPS, MRP, EOQ, batch sizing, and resource planning.</li>
+            <li>Recommended a hybrid schedule to better match estimated demand and reduce excess inventory.</li>
           </ul>
-          <p class="subproject-name">LAUNCH & RECOVERY SYSTEM</p>
-          <ul class="compact-bullets">
-            <li>Designed a mechanical recovery fixture in SolidWorks using static equilibrium calculations, then prepared and assembled the aluminum extrusion structure for testing.</li>
-          </ul>
+          <div class="stats-pair"><div><strong>$75.77</strong><span>MODELED DIRECT COST / UNIT</span></div><div><strong>~$130</strong><span>RETAIL REFERENCE IN STUDY</span></div></div>
           <div class="mini-gallery">
-            <figure><button class="image-button" type="button" data-lightbox="assets/rfal-electronics.webp" data-caption="BlueROV electronic enclosure integration"><img loading="lazy" src="assets/rfal-electronics.webp" alt="Partially assembled cylindrical enclosure with electronics and internal mounting" /></button><figcaption>ELECTRONICS ENCLOSURE</figcaption></figure>
-            <figure><button class="image-button" type="button" data-lightbox="assets/rfal-launch-cad.webp" data-caption="SolidWorks design of the launch and recovery structure"><img loading="lazy" src="assets/rfal-launch-cad.webp" alt="SolidWorks CAD model of the launch and recovery frame" /></button><figcaption>RECOVERY SYSTEM CAD</figcaption></figure>
-            <figure><button class="image-button" type="button" data-lightbox="assets/rfal-launch-finished.webp" data-caption="Constructed launch and recovery assembly"><img loading="lazy" src="assets/rfal-launch-finished.webp" alt="Completed aluminum extrusion launch and recovery apparatus" /></button><figcaption>FABRICATED STRUCTURE</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/mfg-comparison.webp" data-caption="Level versus hybrid production comparison and conclusion"><img loading="lazy" src="assets/mfg-comparison.webp" alt="Comparison slide discussing level versus hybrid production strategies" /></button><figcaption>PRODUCTION STRATEGY</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/mfg-schedule.webp" data-caption="Level versus hybrid master production schedules"><img loading="lazy" src="assets/mfg-schedule.webp" alt="Master production schedule comparison of level and hybrid plans" /></button><figcaption>PRODUCTION SCHEDULING</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/mfg-cost.webp" data-caption="Final product cost analysis"><img loading="lazy" src="assets/mfg-cost.webp" alt="Manufacturing cost analysis including a modeled direct unit cost of 75.77 dollars" /></button><figcaption>COST ANALYSIS</figcaption></figure>
           </div>
-          <div class="tag-list"><span>SolidWorks</span><span>CAD-to-Fabrication</span><span>Electrical Integration</span><span>Robotics</span></div>
+          <div class="tag-list"><span>Process Planning</span><span>MPS / MRP</span><span>Capacity Analysis</span><span>Cost Modeling</span></div>
         </article>
 
         <!-- FRC -->
@@ -183,8 +183,8 @@
             <li>Helped guide the progression from digital design to physical competition robots across multiple seasons.</li>
           </ul>
           <div class="mini-gallery mini-gallery-large">
-            <figure><button class="image-button" type="button" data-lightbox="assets/robot-01.webp" data-caption="FIRST Robotics Team 1807 — competition robot"><img loading="lazy" src="assets/robot-01.webp" alt="FIRST Team 1807 robot with exposed drivetrain and frame components" /></button><figcaption>COMPETITION ROBOT</figcaption></figure>
-            <figure><button class="image-button" type="button" data-lightbox="assets/robot-03.webp" data-caption="FIRST Robotics Team 1807 — mechanical mechanisms"><img loading="lazy" src="assets/robot-03.webp" alt="FIRST Team 1807 robot with articulated mechanisms" /></button><figcaption>MECHANISM INTEGRATION</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/robot-01.webp" data-caption="2020 FIRST Robotics Competition robot — Infinite Recharge"><img loading="lazy" src="assets/robot-01.webp" alt="2020 FIRST Team 1807 robot from the Infinite Recharge game season" /></button><figcaption>2020 · INFINITE RECHARGE</figcaption></figure>
+            <figure><button class="image-button" type="button" data-lightbox="assets/robot-03.webp" data-caption="2022 FIRST Robotics Competition robot — Rapid React"><img loading="lazy" src="assets/robot-03.webp" alt="2022 FIRST Team 1807 robot from the Rapid React game season" /></button><figcaption>2022 · RAPID REACT</figcaption></figure>
           </div>
           <div class="tag-list"><span>Autodesk Inventor</span><span>Mechanical Design</span><span>Full Assembly CAD</span><span>Design Leadership</span></div>
         </article>
